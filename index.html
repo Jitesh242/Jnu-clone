@@ -1,0 +1,1640 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+
+    <style>
+      /* Global box-sizing to prevent overflow */
+      *, *::before, *::after {
+        box-sizing: border-box;
+      }
+      
+      .main {
+        width: 100%;
+        height: 100%;
+        margin: auto;
+        position: sticky;
+        top: 0%;
+        z-index: 5;
+      }
+      body {
+        margin: 0%;
+      }
+      .t-nav {
+        display: flex;
+        justify-content: space-around;
+        background-color: #ff4f00;
+        text-decoration: none;
+        width: 100%;
+        height: 2.5rem;
+        margin-top: 0%;
+
+        a {
+          color: white;
+        }
+      }
+      .top-nav {
+        gap: 2rem;
+        color: white;
+        padding-top: 8px;
+      }
+      .con {
+        padding: 1rem;
+        text-decoration: none;
+      }
+      .r-nav {
+        padding-top: 8px;
+      }
+
+      .sec-nav {
+        height: 6rem;
+        display: flex;
+        background-color: white;
+        justify-content: space-around;
+        gap: 32rem;
+
+        .but {
+          margin-top: 2rem;
+
+          .butn {
+            padding: 13px;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 5px;
+            background-color: #ff4f00;
+            color: white;
+            border: none;
+          font-weight: 500px;
+          font-size: 1rem;
+          }
+        }
+      }
+      .logo {
+        height: 3rem;
+        width: auto;
+        display: flex;
+        margin-top: 1rem;
+        gap: 0.5rem;
+        align-items: center;
+      }
+      
+      .logo img {
+        height: 100%;
+        width: auto;
+        max-width: 3rem;
+        object-fit: contain;
+      }
+
+      .link{
+        height: 2.5rem;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        
+        background-color:rgb(208, 185, 185);
+        a {
+          text-decoration: none;
+          color: black;
+          padding-left: 0.5rem;
+          /* margin: auto; */
+        }
+      }
+      .lin{
+        margin: auto;
+        justify-content: space-around;
+          font-size: 1.2rem;        
+      }
+
+      .img-j{
+        width: 100%;
+        height: 100vh;
+      } 
+
+
+      .nav-img{
+        display: flex;
+
+          .lef-img{
+        width: 17rem;
+        height: 33rem;
+        margin-left: 6.5rem;
+        margin-left: 2.5rem;
+        border-radius: 10px;
+        box-shadow: 3px 3px 8px 3px gray;
+      }
+      .lef-img1{
+         width: 17rem;
+        height: 33rem;
+        margin-top: 6rem;
+        /* gap: 2rem; */
+        margin-left: 2.5rem;
+        border-radius: 10px;
+        box-shadow: 3px 3px 8px 3px gray;
+      }
+      }
+      .right-box {
+        display: flex;
+        margin-top: 6rem;
+      }
+      .right-box-1{
+        margin-left: 2.5rem;
+        margin-right: 4rem;
+
+        .about-us{
+            padding: 13px;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 5px;
+            background-color: #ff4f00;
+            color: white;
+            border: none;
+            font-weight: 500px;
+            font-size: 1rem;
+        }
+      }
+
+
+
+      .heading{
+        margin-top: 7rem;
+        text-align: center;
+      }
+      .card{
+        width: 16.5rem;
+        height: 15rem;
+        margin-top: 2.5rem;
+        border: dotted;
+        border-radius: 1rem;
+      }
+      .under-card{
+        width: 6.5rem;
+        height: 6.5rem;
+        margin-top: 1.5rem;
+        color: white;
+        border-radius: 50%;
+        margin: auto;
+        background-color: #ff4f00;
+
+        .date{
+            padding-left: 2.5rem;
+        }
+      }
+          .date1{
+          color: black;
+          font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+          font-size: 18px;
+          text-align: center;
+        }
+
+      .main-card{
+        display: flex;
+        gap: 2rem;
+        margin-left: 6.5rem;
+      }
+
+      .view-all{
+            padding: 13px;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 5px;
+            background-color: #ff4f00;
+            color: white;
+            border: none;
+            font-weight: 500px;
+            font-size: 1rem;
+            margin-left: 47%;
+            margin-top: 3rem;
+      }
+
+      .faculties{
+        width: 100%;
+        height: 100vh;
+        margin-top: 5rem;
+      }
+
+      .heading-2{
+        margin-top: 4rem;
+        text-align: center;
+      }
+
+      .company{
+        width: 100%;
+        height: 10rem;
+        background-color: #ff4f00;
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 4rem;
+
+        .comp{
+          margin-top: 2.5rem;
+          width: 10rem;
+          height: 5rem;
+        }
+      }
+
+
+      #art{
+        text-align: center;
+        margin-top: 5rem;
+      }
+      .article{
+        width: 23rem;
+        height: 26rem;
+        border-radius: 7px;
+        background-color: lightgray;
+        box-shadow: 3px 3px 8px 3px black;
+
+        .Read-more{
+            padding: 13px;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 5px;
+            background-color: #ff4f00;
+            color: white;
+            border: none;
+            font-weight: 500px;
+            font-size: 1rem;
+            margin-top: 1rem;
+            margin-left: 2rem;
+        }
+
+        #Feb {
+          margin-left: 2rem;
+        }
+      }
+      .blogs{
+        width: 21rem;
+        margin: auto;
+        margin-top: 1rem;
+        margin-left: 1rem;
+        border-radius: 7px;
+      }
+      .blogs-r{
+        width: 21rem;
+        height: 12rem;
+        margin: auto;
+        margin-top: 1rem;
+        margin-left: 1rem;
+        border-radius: 7px;
+      }
+      .main-blog{
+        display: flex;
+        gap: 2rem;
+        margin-left: 6.5rem;
+        margin-top: 2rem;
+      }
+
+      #head-4{
+        text-align: center;
+        margin-top: 5rem;
+      }
+
+      .card-2{
+        display: flex;
+
+        .photo-img{
+          width: 100px;
+          height: 100px;
+          border-radius: 50%;
+          margin-left: 2rem;
+          margin-top: 3rem;
+        }
+
+        .details{
+          margin-left: 3rem;
+        }
+        p{
+          color: white;
+          margin-left: 2.5rem;
+          margin-top: 3rem;
+          gap: 0%;
+        }
+      }
+
+      .button-card{
+        width: 35rem;
+        height: 20rem;
+        background-color: #ff4f00;
+        box-shadow: 2px 2px 6px 3px black;
+      }
+              p{
+          color: white;
+          margin-left: 2.5rem;
+          margin-right: 3rem;
+        }
+
+        .main-card-4{
+          display: flex;
+          gap: 2rem;
+          margin-left: 6.5rem;
+          margin-top: 2rem;
+        }
+
+        .bottom-box-1{
+          background-color: rgb(42, 38, 38);
+          width: 100%;
+          height: 32rem;
+
+
+        }
+
+        .bottom-box{
+          display: flex;
+          /* justify-content: space-around; */
+  
+        }
+        .jnu-logo{
+          width: 12rem;
+          height: 5rem;
+          border-radius: 7px;
+          margin-top: 3rem;
+          margin-left: 6.5rem;
+        }
+
+        #head-7{
+          color: #ff4f00;
+          margin-left: 6.5rem;
+          margin-top: 3rem;
+          margin-right: 7rem;
+        }
+        #info{
+          color: white;
+          margin-left: 6.5rem;
+        }
+
+        .all-logo{
+          margin-left: 37rem;
+          margin-top: 1rem;
+        }
+        #face{
+          background-color: #fff;
+          border-radius: 50%;
+          padding: 12px;
+        }
+
+        /* .footer{
+          margin-top: 0%;
+          width: 100%;
+          height: 3rem;
+          background-color: rgb(42, 38, 38);
+
+        } */
+        .right-para{
+          color: black;
+          font-family: Georgia, 'Times New Roman', Times, serif;
+          font-size: 20px;
+        }
+
+         /* Responsive Design */
+         @media (max-width: 1400px) {
+           .sec-nav {
+             gap: 25rem;
+           }
+           
+           .main-card, .main-blog, .main-card-4 {
+             margin-left: 4rem;
+           }
+           
+           .right-box-1 {
+             margin-right: 3rem;
+           }
+         }
+
+         @media (max-width: 1200px) {
+           .sec-nav {
+             gap: 20rem;
+           }
+           
+           .main-card, .main-blog, .main-card-4 {
+             margin-left: 3rem;
+           }
+           
+           .right-box-1 {
+             margin-right: 2rem;
+           }
+           
+           .logo {
+             height: 2.5rem;
+             width: 2.5rem;
+           }
+         }
+
+         @media (max-width: 1024px) {
+           /* iPad Pro and Laptop */
+           .sec-nav {
+             gap: 15rem;
+             padding: 0.5rem;
+           }
+           
+           .main-card, .main-blog, .main-card-4 {
+             margin-left: 2rem;
+             gap: 1.5rem;
+           }
+           
+           .right-box-1 {
+             margin-right: 1.5rem;
+           }
+           
+           .lef-img, .lef-img1 {
+             width: 15rem;
+             height: 28rem;
+           }
+           
+           .card {
+             width: 15rem;
+             height: 13rem;
+           }
+           
+           .article {
+             width: 20rem;
+             height: 24rem;
+           }
+           
+           .button-card {
+             width: 30rem;
+             height: 18rem;
+           }
+           
+           .logo {
+             height: 2.2rem;
+             width: 2.2rem;
+           }
+         }
+
+         @media (max-width: 768px) {
+           /* iPad and Small Laptop */
+           .menu-toggle { display: block; }
+           .link { display: none; }
+           
+           /* Prevent overflow on mobile */
+           * {
+             box-sizing: border-box;
+           }
+           
+           .sec-nav {
+             gap: 1rem;
+             height: auto;
+             min-height: 6rem;
+             flex-direction: column;
+             padding: 1rem;
+             width: 100%;
+           }
+           
+           .t-nav {
+             flex-direction: column;
+             height: auto;
+             padding: 1rem 0;
+           }
+           
+           .top-nav, .r-nav {
+             justify-content: center;
+             gap: 1rem;
+           }
+           
+           .link {
+             height: auto;
+             min-height: 2.5rem;
+             padding: 1rem 0;
+           }
+           
+           .lin {
+             flex-direction: column;
+             text-align: center;
+             gap: 0.5rem;
+           }
+           
+           .right-box {
+             flex-direction: column;
+             margin: 2rem 1rem;
+           }
+           
+           .nav-img {
+             flex-direction: column;
+             align-items: center;
+           }
+           
+           .lef-img, .lef-img1 {
+             width: 90%;
+             max-width: 17rem;
+             margin: 1rem 0;
+             height: auto;
+             max-height: 33rem;
+           }
+           
+           .main-card, .main-blog, .main-card-4 {
+             margin: 2rem 1rem;
+             gap: 1rem;
+             flex-wrap: wrap;
+             justify-content: center;
+             width: calc(100% - 2rem);
+             max-width: 100%;
+           }
+           
+           .card {
+             margin: 1rem 0;
+             width: calc(50% - 0.5rem);
+             max-width: 16.5rem;
+             min-width: 280px;
+             flex-shrink: 0;
+           }
+           
+           .article {
+             width: calc(50% - 0.5rem);
+             max-width: 20rem;
+             min-width: 280px;
+             flex-shrink: 0;
+           }
+           
+           .button-card {
+             width: calc(50% - 0.5rem);
+             max-width: 25rem;
+             min-width: 280px;
+             flex-shrink: 0;
+           }
+           
+           .company {
+             padding: 1rem 0;
+             width: 100%;
+             overflow-x: auto;
+           }
+           
+           .company .comp {
+             width: 6rem;
+             height: 3rem;
+             flex-shrink: 0;
+           }
+           
+           .bottom-box {
+             flex-direction: column;
+             text-align: center;
+             width: 100%;
+             padding: 0 1rem;
+           }
+           
+           .jnu-logo {
+             margin: 1rem auto;
+             max-width: 100%;
+           }
+           
+           .view-all {
+             margin: 2rem auto;
+             margin-left: auto;
+           }
+           
+           .faculties {
+             height: auto;
+             max-height: 100vh;
+             width: 100%;
+           }
+           
+           .img-j {
+             height: auto;
+             max-height: 100vh;
+             width: 100%;
+           }
+           
+           .logo {
+             height: 2.5rem;
+             width: auto;
+             max-width: 100%;
+             flex-wrap: wrap;
+             justify-content: center;
+           }
+           
+           .logo img {
+             height: 2rem;
+             max-width: 2rem;
+             flex-shrink: 1;
+           }
+         }
+
+         @media (max-width: 600px) {
+           /* Large Mobile */
+           .sec-nav {
+             gap: 1rem;
+             padding: 0.5rem;
+           }
+           
+           .main-card, .main-blog, .main-card-4 {
+             margin: 1.5rem 0.5rem;
+             gap: 0.8rem;
+           }
+           
+           .card {
+             width: 100%;
+             max-width: 14rem;
+             height: 12rem;
+           }
+           
+           .article {
+             width: 100%;
+             max-width: 18rem;
+             height: 22rem;
+           }
+           
+           .button-card {
+             width: 100%;
+             max-width: 25rem;
+             height: 16rem;
+           }
+           
+           .lef-img, .lef-img1 {
+             width: 100%;
+             max-width: 15rem;
+             height: auto;
+             max-height: 25rem;
+           }
+           
+           .logo {
+             height: 1.8rem;
+             width: 1.8rem;
+           }
+         }
+
+         @media (max-width: 480px) {
+           /* Mobile */
+           .con {
+             padding: 0.5rem;
+             font-size: 0.9rem;
+           }
+           
+           .sec-nav .but .butn {
+             padding: 10px;
+             font-size: 0.9rem;
+           }
+           
+           .main-card, .main-blog, .main-card-4 {
+             margin: 1rem 0.5rem;
+             gap: 0.8rem;
+             width: calc(100% - 1rem);
+           }
+           
+           .card {
+             width: 100%;
+             max-width: 100%;
+             margin: 0.5rem 0;
+           }
+           
+           .article {
+             width: 100%;
+             max-width: 100%;
+             margin: 0.5rem 0;
+           }
+           
+           .button-card {
+             width: 100%;
+             max-width: 100%;
+             margin: 0.5rem 0;
+           }
+           
+           .lef-img, .lef-img1 {
+             width: 100%;
+             max-width: none;
+           }
+           
+           .company .comp {
+             width: 5rem;
+             height: 2.5rem;
+           }
+           
+           .right-box-1 {
+             margin: 0 0.5rem;
+             width: calc(100% - 1rem);
+           }
+           
+           .jnu-logo {
+             margin-left: 1rem;
+           }
+           
+           #head-7 {
+             margin-left: 1rem;
+             margin-right: 1rem;
+           }
+           
+           #info {
+             margin-left: 1rem;
+           }
+           
+           .all-logo {
+             margin-left: 1rem;
+           }
+           
+           .logo {
+             height: 2rem;
+             width: auto;
+             max-width: 100%;
+             flex-wrap: wrap;
+             justify-content: center;
+           }
+           
+           .logo img {
+             height: 1.5rem;
+             max-width: 1.5rem;
+             flex-shrink: 1;
+           }
+         }
+
+         @media (max-width: 375px) {
+           /* Small Mobile (iPhone SE) */
+           .sec-nav {
+             padding: 0.3rem;
+           }
+           
+           .main-card, .main-blog, .main-card-4 {
+             margin: 1rem 0.3rem;
+             gap: 0.5rem;
+           }
+           
+           .card, .article, .button-card {
+             margin: 0.5rem 0;
+             padding: 0.5rem;
+           }
+           
+           .company .comp {
+             width: 4.5rem;
+             height: 2.2rem;
+           }
+           
+           .logo {
+             height: 1.8rem;
+             width: auto;
+             max-width: 100%;
+             flex-wrap: wrap;
+             justify-content: center;
+           }
+           
+           .logo img {
+             height: 1.3rem;
+             max-width: 1.3rem;
+             flex-shrink: 1;
+           }
+         }
+
+         @media (max-width: 320px) {
+           /* Very Small Mobile */
+           .t-nav {
+             padding: 0.5rem 0;
+           }
+           
+           .con {
+             padding: 0.3rem;
+             font-size: 0.8rem;
+           }
+           
+           .sec-nav .but .butn {
+             padding: 8px;
+             font-size: 0.8rem;
+           }
+           
+           .lin a {
+             font-size: 1rem;
+             padding: 0.3rem;
+           }
+           
+           .card, .article, .button-card {
+             margin: 0.5rem 0;
+             padding: 0.5rem;
+           }
+           
+           .company .comp {
+             width: 4rem;
+             height: 2rem;
+           }
+           
+           .logo {
+             height: 1.5rem;
+             width: auto;
+             max-width: 100%;
+             flex-wrap: wrap;
+             justify-content: center;
+           }
+           
+           .logo img {
+             height: 1.2rem;
+             max-width: 1.2rem;
+             flex-shrink: 1;
+           }
+         }
+
+         /* Landscape Mobile */
+         @media (max-height: 500px) and (orientation: landscape) {
+           .sec-nav {
+             height: auto;
+             min-height: 4rem;
+           }
+           
+           .img-j, .faculties {
+             height: 60vh;
+           }
+           
+           .right-box {
+             margin-top: 3rem;
+           }
+           
+           .heading {
+             margin-top: 3rem;
+           }
+           
+           .heading-2 {
+             margin-top: 2rem;
+           }
+         }
+
+         /* High DPI Screens */
+         @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+           .logo img, .jnu-logo img {
+             image-rendering: -webkit-optimize-contrast;
+             image-rendering: crisp-edges;
+           }
+         }
+
+         /* Mobile-First Responsive Design */
+         @media (min-width: 360px) and (max-width: 767px) {
+           /* Mobile Devices 360px and larger */
+           .sec-nav {
+             gap: 1rem;
+             padding: 0.8rem;
+             height: auto;
+             min-height: 5rem;
+             flex-direction: column;
+           }
+           
+           .t-nav {
+             flex-direction: column;
+             height: auto;
+             padding: 0.8rem 0;
+           }
+           
+           .top-nav, .r-nav {
+             justify-content: center;
+             gap: 0.8rem;
+             flex-wrap: wrap;
+           }
+           
+           .con {
+             padding: 0.6rem;
+             font-size: 0.9rem;
+             white-space: nowrap;
+           }
+           
+           .link {
+             height: auto;
+             min-height: 3rem;
+             padding: 0.8rem 0;
+           }
+           
+           .lin {
+             flex-direction: column;
+             text-align: center;
+             gap: 0.8rem;
+             padding: 0.5rem;
+           }
+           
+           .lin a {
+             padding: 0.5rem 1rem;
+             font-size: 1.1rem;
+             border-radius: 5px;
+             transition: background-color 0.3s;
+           }
+           
+           .lin a:hover {
+             background-color: rgba(255, 255, 255, 0.3);
+           }
+           
+           .right-box {
+             flex-direction: column;
+             margin: 2rem 1rem;
+             gap: 2rem;
+           }
+           
+           .nav-img {
+             flex-direction: column;
+             align-items: center;
+             gap: 1.5rem;
+           }
+           
+           .lef-img, .lef-img1 {
+             width: 100%;
+             max-width: 20rem;
+             height: auto;
+             max-height: 35rem;
+             margin: 0;
+             border-radius: 15px;
+           }
+           
+           .right-box-1 {
+             margin: 0;
+             padding: 1rem;
+             text-align: center;
+           }
+           
+           .right-box-1 h1 {
+             font-size: 1.8rem;
+             margin-bottom: 1rem;
+           }
+           
+           .right-para {
+             font-size: 1.1rem;
+             line-height: 1.7;
+             margin-bottom: 1.5rem;
+           }
+           
+           .about-us {
+             padding: 15px 25px;
+             font-size: 1.1rem;
+             border-radius: 25px;
+             transition: transform 0.3s;
+           }
+           
+           .about-us:hover {
+             transform: scale(1.05);
+           }
+           
+           .main-card, .main-blog, .main-card-4 {
+             margin: 2rem 1rem;
+             gap: 1.5rem;
+             flex-wrap: wrap;
+             justify-content: center;
+           }
+           
+           .card {
+             margin: 1rem 0;
+             width: 100%;
+             max-width: 18rem;
+             height: auto;
+             min-height: 16rem;
+             padding: 1.5rem;
+             border-radius: 15px;
+             transition: transform 0.3s;
+           }
+           
+           .card:hover {
+             transform: translateY(-5px);
+           }
+           
+           .under-card {
+             width: 5rem;
+             height: 5rem;
+             margin: 1rem auto;
+           }
+           
+           .under-card .date {
+             font-size: 1.3rem;
+             padding: 0;
+           }
+           
+           .date1 {
+             font-size: 1rem;
+             margin: 1rem 0;
+             padding: 0 0.5rem;
+           }
+           
+           .article {
+             width: 100%;
+             max-width: 20rem;
+             height: auto;
+             min-height: 28rem;
+             padding: 1.5rem;
+             border-radius: 15px;
+             transition: transform 0.3s;
+           }
+           
+           .article:hover {
+             transform: translateY(-5px);
+           }
+           
+           .blogs, .blogs-r {
+             width: 100%;
+             height: auto;
+             margin: 1rem 0;
+             border-radius: 10px;
+           }
+           
+           .Read-more {
+             padding: 12px 20px;
+             font-size: 1rem;
+             border-radius: 20px;
+             margin: 1rem auto;
+             display: block;
+             transition: background-color 0.3s;
+           }
+           
+           .Read-more:hover {
+             background-color: #e64500;
+           }
+           
+           .button-card {
+             width: 100%;
+             max-width: 28rem;
+             height: auto;
+             min-height: 22rem;
+             padding: 1.5rem;
+             border-radius: 15px;
+             transition: transform 0.3s;
+           }
+           
+           .button-card:hover {
+             transform: translateY(-5px);
+           }
+           
+           .card-2 .photo-img {
+             width: 80px;
+             height: 80px;
+             margin: 1rem auto;
+             display: block;
+           }
+           
+           .card-2 .details {
+             margin: 1rem 0;
+             text-align: center;
+           }
+           
+           .card-2 p {
+             margin: 0.5rem 0;
+             text-align: center;
+           }
+           
+           .company {
+             padding: 2rem 1rem;
+             gap: 1.5rem;
+             flex-wrap: wrap;
+             justify-content: center;
+           }
+           
+           .company .comp {
+             width: 7rem;
+             height: 3.5rem;
+             margin: 0.5rem;
+             transition: transform 0.3s;
+           }
+           
+           .company .comp:hover {
+             transform: scale(1.1);
+           }
+           
+           .bottom-box {
+             flex-direction: column;
+             text-align: center;
+             gap: 2rem;
+             padding: 1rem;
+             background-color: #333;
+           }
+           
+           .jnu-logo {
+             margin: 1rem auto;
+             width: 10rem;
+             height: 4rem;
+           }
+           
+           #head-7 {
+             margin: 1rem 0;
+             font-size: 1.2rem;
+           }
+           
+           #info {
+             margin: 0.5rem 0;
+             font-size: 1rem;
+           }
+           
+           .all-logo {
+             margin: 2rem auto;
+             text-align: center;
+           }
+           
+           #face {
+             margin: 0 0.8rem;
+             padding: 15px;
+             font-size: 1.2rem;
+             transition: transform 0.3s;
+           }
+           
+           #face:hover {
+             transform: scale(1.2);
+           }
+           
+           .view-all {
+             margin: 2rem auto;
+             padding: 15px 30px;
+             font-size: 1.1rem;
+             border-radius: 25px;
+             transition: transform 0.3s;
+           }
+           
+           .view-all:hover {
+             transform: scale(1.05);
+           }
+           
+           .heading, .heading-2, #art, #head-4 {
+             margin-top: 3rem;
+             padding: 0 1rem;
+             font-size: 1.8rem;
+           }
+           
+           .faculties {
+             height: auto;
+             max-height: 80vh;
+             border-radius: 15px;
+             margin: 2rem 1rem;
+           }
+           
+           .img-j {
+             height: auto;
+             max-height: 80vh;
+             border-radius: 15px;
+           }
+           
+           .logo {
+             height: 2.2rem;
+             width: 2.2rem;
+           }
+           
+           /* Mobile Navigation Improvements */
+           .sec-nav .but .butn {
+             padding: 12px 25px;
+             font-size: 1.1rem;
+             border-radius: 25px;
+             transition: all 0.3s;
+           }
+           
+           .sec-nav .but .butn:hover {
+             background-color: #e64500;
+             transform: scale(1.05);
+           }
+         }
+
+         @media (min-width: 360px) and (max-width: 480px) {
+           /* Small Mobile Optimization */
+           .con {
+             padding: 0.5rem;
+             font-size: 0.85rem;
+           }
+           
+           .sec-nav .but .butn {
+             padding: 10px 20px;
+             font-size: 1rem;
+           }
+           
+           .card {
+             max-width: 16rem;
+             padding: 1rem;
+           }
+           
+           .article {
+             max-width: 18rem;
+             padding: 1rem;
+           }
+           
+           .button-card {
+             max-width: 25rem;
+             padding: 1rem;
+           }
+           
+           .company .comp {
+             width: 6rem;
+             height: 3rem;
+           }
+           
+           .logo {
+             height: 2rem;
+             width: 2rem;
+           }
+         }
+
+         @media (min-width: 360px) and (max-width: 375px) {
+           /* iPhone SE and Similar */
+           .sec-nav {
+             padding: 0.5rem;
+           }
+           
+           .main-card, .main-blog, .main-card-4 {
+             margin: 1.5rem 0.5rem;
+             gap: 1rem;
+           }
+           
+           .card, .article, .button-card {
+             margin: 0.8rem 0;
+             padding: 0.8rem;
+           }
+           
+           .company .comp {
+             width: 5.5rem;
+             height: 2.8rem;
+           }
+           
+           .logo {
+             height: 1.8rem;
+             width: 1.8rem;
+           }
+         }
+      /* Mobile menu toggle (hamburger) */
+      .menu-toggle {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 1.8rem;
+        margin-top: 1.2rem;
+        cursor: pointer;
+        color: #333;
+      }
+
+      /* Sidebar for mobile */
+      .sidebar-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.4);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+        z-index: 9;
+      }
+
+      .sidebar-backdrop.show {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        width: 270px;
+        background: #ffffff;
+        box-shadow: 2px 0 10px rgba(0,0,0,0.15);
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .sidebar.open { transform: translateX(0); }
+
+      .sidebar-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem;
+        background-color: #ff4f00;
+        color: #fff;
+        font-weight: 600;
+      }
+
+      .sidebar-close {
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 1.6rem;
+        cursor: pointer;
+      }
+
+      .sidebar-links {
+        display: flex;
+        flex-direction: column;
+        padding: 0.5rem 0.75rem 1rem 0.75rem;
+        gap: 0.25rem;
+      }
+
+      .sidebar-links a {
+        text-decoration: none;
+        color: #111;
+        padding: 0.75rem 0.5rem;
+        border-radius: 6px;
+      }
+
+      .sidebar-links a:hover {
+        background: rgba(0,0,0,0.06);
+      }
+
+      @media (max-width: 768px) {
+        .menu-toggle { display: block; }
+        .link { display: none; }
+      }
+      </style>
+  </head>
+  <body>
+<div class="main">
+      <div class="t-nav">
+        <div class="top-nav">
+          <a class="con" href="#"
+            ><i class="fa-solid fa-phone-volume"></i>+91 8585245652</a
+          >
+          <a class="con" href="#"
+            ><i class="fa-regular fa-envelope"></i
+            >info@jagannathuniversity.org</a
+          >
+        </div>
+        <div class="r-nav">
+          <a class="con" href="#"><i class="fa-solid fa-user"></i>Admissions 2025-26</a>
+          <a class="con" href="#"><i class="fa-solid fa-phone"></i>Contact us</a>
+        </div>
+      </div>
+
+
+            <div class="sec-nav">
+        <div class="logo">
+          <img src="download.png" alt="jagannath university" />
+          <img class="" src="naac.jpg" alt="" />
+        </div>
+        <div class="but">
+          <button class="butn">Apply Now</button>
+        </div>
+        <button class="menu-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <div class="link">
+          <div class="lin">
+                  <a href="#">AboutUs &#9662;</a>
+                  <a href="#">Admissions &#9662;</a>
+                  <a href="#">Faculties &#9662;</a>
+                  <a href="#">Life @ JU &#9662;</a>
+                  <a href="#">Student Zones &#9662;</a>
+                  <a href="#">Examinations &#9662;</a>
+                  <a href="#">Placements &#9662;</a>
+                  <a href="#">Research &#9662;</a>
+                  <a href="#">Events &#9662;</a>
+                  <a href="#">JUIC</a>
+                  <a href="#">JUEE-2025 </a>
+          </div>
+      </div>
+
+      <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+      <nav class="sidebar" id="mobile-sidebar" aria-hidden="true">
+        <div class="sidebar-header">
+          <span>Menu</span>
+          <button class="sidebar-close" id="sidebar-close" aria-label="Close menu">&times;</button>
+        </div>
+        <div class="sidebar-links">
+          <a href="#">AboutUs &#9662;</a>
+          <a href="#">Admissions &#9662;</a>
+          <a href="#">Faculties &#9662;</a>
+          <a href="#">Life @ JU &#9662;</a>
+          <a href="#">Student Zones &#9662;</a>
+          <a href="#">Examinations &#9662;</a>
+          <a href="#">Placements &#9662;</a>
+          <a href="#">Research &#9662;</a>
+          <a href="#">Events &#9662;</a>
+          <a href="#">JUIC</a>
+          <a href="#">JUEE-2025</a>
+        </div>
+      </nav>
+    </div>
+</div>
+
+      <div >
+      <img class="img-j" src="slider-04.jpg" alt="image">
+      </div>
+
+
+<div class="right-box">
+        <div class="nav-img">
+        <img class="lef-img" src="jitesh.jpg" alt="">
+        <img class="lef-img1" src="jitesh2.jpg" alt="">
+      </div>
+
+      <div class="right-box-1">
+      <h1>Welcome to Jagan Nath University</h1>
+      <br>
+      <h1>NAAC accredited University in Jaipur, Rajasthan</h1>
+      <br>
+      <p class="right-para"><b>Jagan Nath University, Jaipur</b> has been established by an Act of the Rajasthan State Legislature (Act No. 19 of 2008) on April 16, 2008, approved under section 2(f) by the UGC Act, 1956, accredited <b>by NAAC (2nd Cycle) with "A" grade</b> in 2022 and is member of the Association of Indian Universities (AIU). The University has also acquired a distinctive status in agriculture education of having been <b>accredited by ICAR for 5 years its B.Sc. (Hons.) Agriculture</b> program.</p>
+      <br>
+      <p><b>The University is offering UG and PG programs in the areas of...</b></p>
+      <br>
+      <button class="about-us">About Us <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+</div>
+
+
+      <h1 class="heading">LATEST EVENTS & UPDATES</h1>
+        <div class="main-card">
+            <div class="card">
+              <div class="under-card">
+                  <h1 class="date">29</h1>
+                  <p class="march">Mar</p>
+              </div>
+               <p class="date1">DevSummit 2025 hackathon</p>
+             </div>
+            <div class="card">
+              <div class="under-card">
+                  <h1 class="date">05</h1>
+                  <p class="march">Feb</p>
+              </div>
+               <p class="date1">National Physiotherapy Continuum 2025</p>
+             </div>
+            <div class="card">
+              <div class="under-card">
+                  <h1 class="date">01</h1>
+                  <p class="march">Mar</p>
+              </div>
+               <p class="date1">4th Jagannath Gupta Memorial Moot Court Competition, 2025</p>
+             </div>
+            <div class="card">
+              <div class="under-card">
+                  <h1 class="date">22</h1>
+                  <p class="march">Apr</p>
+              </div>
+               <p class="date1">Poster Making Competition on the occasion of world earth day</p>
+             </div>
+        </div>
+        <button class="view-all">View All</button>
+
+        <img class="faculties" src="faculties1.jpg" alt="">
+
+
+
+
+
+        <h1 class="heading-2">Latest News & Updates</h1>
+
+                <div class="main-card">
+            <div class="card">
+              <div class="under-card">
+                  <h1 class="date">22</h1>
+                  <p class="march">July</p>
+              </div>
+               <p class="date1">MOOCS Course list-July-2025</p>
+             </div>
+            <div class="card">
+              <div class="under-card">
+                  <h1 class="date">03</h1>
+                  <p class="march">July</p>
+              </div>
+               <p class="date1">Result JUEE 2025-26</p>
+             </div>
+            <div class="card">
+              <div class="under-card">
+                  <h1 class="date">15</h1>
+                  <p class="march">June</p>
+              </div>
+               <p class="date1">Notice reg. filling up due exam.</p>
+             </div>
+            <div class="card">
+              <div class="under-card">
+                  <h1 class="date">17</h1>
+                  <p class="march">May</p>
+              </div>
+               <p class="date1">Result Ph.d Interview.</p>
+             </div>
+        </div>
+        <button class="view-all">View All</button>
+
+        <div class="company">
+          <img class="comp" src="axis.jpg" alt="">
+          <img class="comp" src="cisco.png" alt="">
+          <img class="comp" src="infosys.png" alt="">
+          <img class="comp" src="rbi.png" alt="">
+          <img class="comp" src="tcs.jpg" alt="">
+          <img class="comp" src="hdfc.png" alt="">
+        </div>
+
+
+
+        <h1 id="art">ARTICLES AND VLOGS</h1>
+
+        <div class="main-blog">
+          <div class="article">
+          <img class="blogs" src="blog-1.jpg" alt="">
+          <p id="Feb">📅 Feburary 2, 2025</p>
+          <h3  id="Feb">Top B.Tech Specializations Available Through CUET</h3>
+          <button class="Read-more">Read More <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+
+          <div class="article">
+          <img class="blogs" src="blog-2.jpg" alt="">
+          <p id="Feb">📅 Feburary 2, 2025</p>
+          <h3  id="Feb">Top B.Tech Specializations Available Through CUET</h3>
+          <button class="Read-more">Read More <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+
+          <div class="article">
+          <img class="blogs-r" src="blog-3.jpg" alt="">
+          <p id="Feb">📅 Feburary 2, 2025</p>
+          <h3  id="Feb">Top B.Tech Specializations Available Through CUET</h3>
+          <button class="Read-more">Read More <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+        <button class="view-all">View All</button>
+
+
+
+        <h1 id="head-4">Creating A Community Of Life Long Learners.</h1>
+        <div class="main-card-4">
+          
+            <div class="button-card">
+                <div class="card-2">
+              <div class="photo">
+              <img class="photo-img" src="rrrrr.jpg" alt="">
+              </div>
+              <div class="details">           
+                <p>Jitesh kumar</p>
+                <p>BCA, 2023-2026 Batch</p>
+              </div>
+            </div>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>Jagannath University is good  at education. The management is very supportive and help the student in their placement.</p>
+            </div>
+            <div class="button-card">
+                <div class="card-2">
+              <div class="photo">
+              <img class="photo-img" src="rrrrr.jpg" alt="">
+              </div>
+              <div class="details">           
+                <p>Jitesh kumar</p>
+                <p>BCA, 2023-2026 Batch</p>
+              </div>
+            </div>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>My three years in the Bacholer of computer application program at Jagannath University were among the best years of my life.</p>
+            </div>
+        </div>
+
+
+        <div class="bottom-box-1">
+          <div class="bottom-box">
+
+          <div>
+          <img class="jnu-logo" src="download.png" alt="">
+          <h3 id="head-7">>> Jagannath University</h3>
+          <p id="info">NH-12, Chaksu Bypass</p>
+          <p id="info">Phone: 123-456-7890</p>
+          <p id="info">Email: info@jagannathuniversity.org</p>
+        </div>
+          <div>
+          <h3 id="head-7">>> Student Helplines</h3>
+          <p id="info">>> Committee for SC/ST/OBC</p>
+          <p id="info">>> Minority Cell</p>
+          <p id="info">>> Student's Grievance Redressal Committee</p>
+          <p id="info">>> Anti-Ragging Committee</p>
+
+        </div>>> 
+          <div>
+          <h3 id="head-7">>> Important Links</h3>
+          <p id="info">>> UGC Public Self-Disclosure</p>
+          <p id="info">>> NIRF</p>
+          <p id="info">>> New Initiatives</p>
+          <p id="info">>> ICAR Documents</p>
+          <p id="info">>> PIO & Appellate Authority</p>
+          <p id="info">>> Public Notices</p>
+        </div>
+          <div class="quick-1">
+          <h3 id="head-7">>> Quick Links</h3>
+          <p id="info">>> Contact Us</p>
+          <p id="info">>> Career</p>
+          <p id="info">>> Alumni</p>
+          <p id="info">>> Online Fee Payment</p>
+          <p id="info">>> Apply Online</p>
+          <p id="info">>> How to Reach</p>
+          <p id="info">>> Blogs</p>
+        </div>
+          </div>
+            <div class="all-logo">
+             <a id="face" href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a id="face" href="#"><i class="fa-brands fa-twitter"></i></a>
+             <a id="face" href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a id="face" href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+              <br>
+              <hr>
+        </div>
+
+  <script>
+    (function() {
+      const toggle = document.querySelector('.menu-toggle');
+      const sidebar = document.getElementById('mobile-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      const closeBtn = document.getElementById('sidebar-close');
+
+      function openMenu() {
+        if (!sidebar || !backdrop) return;
+        sidebar.classList.add('open');
+        backdrop.classList.add('show');
+        sidebar.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeMenu() {
+        if (!sidebar || !backdrop) return;
+        sidebar.classList.remove('open');
+        backdrop.classList.remove('show');
+        sidebar.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      if (toggle) toggle.addEventListener('click', openMenu);
+      if (backdrop) backdrop.addEventListener('click', closeMenu);
+      if (closeBtn) closeBtn.addEventListener('click', closeMenu);
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeMenu();
+      });
+    })();
+  </script>
+  </body>
+</html>
